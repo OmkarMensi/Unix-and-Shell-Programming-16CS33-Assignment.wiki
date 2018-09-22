@@ -2,7 +2,7 @@
 
 **User command:-** zcmp,zdiff
 
-**Description:-** zcmp/zdiff is a command line utility for computer systems that use Unix or a Unix-like operating system. It compares two compressed files which are compression via gzip writes the results to the standard output.  
+**Description:-** zcmp/zdiff is a command line utility for computer systems that use Unix or a Unix-like operating system. It compares two compressed files which are compressed via gzip writes the results to the standard output.  
 
 **Commmand output explanation:-** zcmp/zdiff has compared file f1.txt.gz and file f2.txt.gz
 
